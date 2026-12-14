@@ -25,7 +25,7 @@ By translating the high-friction, compliant contact profile into the Open Arm pl
 ## 📦 Production-Ready STL Models
 
 * **`OpenArm_UCG_left_hard.stl`** — Primary rigid structural jaw adapter for Open Arm parallel sliders (print in PETG-CF / PA-CF / PLA-CF).
-* **`OpenArm_UCG_left_soft.stl`** — Soft TPU pad for the Open Arm left jaw (95A TPU). Approx. 90.1 mm × 29.9 mm × 29.8 mm (L × W × T).
+* **`OpenArm_UCG_left_soft.stl`** — Soft TPU pad for the Open Arm left jaw (95A TPU). Approx. 84.7 mm × 30.4 mm × 30.0 mm (L × W × T).
 
 <div align="center">
 <img src="../../docs/images/renders/openarm_ucg_mujoco_render.png" alt="Open Arm UCG rigid jaw (grey) with soft pad (orange) in MuJoCo" width="720" />
