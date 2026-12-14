@@ -25,6 +25,13 @@ By translating the high-friction, compliant contact profile into the Open Arm pl
 ## 📦 Production-Ready STL Models
 
 * **`OpenArm_UCG_left_hard.stl`** — Primary rigid structural jaw adapter for Open Arm parallel sliders (print in PETG-CF / PA-CF / PLA-CF).
+* **`OpenArm_UCG_left_soft.stl`** — Soft TPU pad for the Open Arm left jaw (95A TPU). Approx. 84.7 mm × 30.4 mm × 30.0 mm (L × W × T).
+
+<div align="center">
+<img src="../../docs/images/renders/openarm_ucg_mujoco_render.png" alt="Open Arm UCG rigid jaw (grey) with soft pad (orange) in MuJoCo" width="720" />
+<br>
+<em>Rigid jaw (grey) with soft pad (orange). MuJoCo scene: <code>openarm_ucg.xml</code>.</em>
+</div>
 
 ---
 
@@ -58,6 +65,6 @@ All models are verified for dimensional accuracy and structural rigidity:
 
 ## 🤝 Community Contributions
 
-> 💡 **Have an additional variation?** If you have designed a complementary right jaw, soft TPU friction insert, or alternate slider bracket for Open Arm, we would love your contribution!
+> 💡 **Have an additional variation?** If you have designed a complementary right jaw, or alternate slider bracket for Open Arm, we would love your contribution!
 >
 > Please submit a **[Pull Request](https://github.com/pgeedh/Open-ENPIRE-Gripper-nvidia/pulls)** following our [Rules for Contributing](../../CONTRIBUTING.md).
