@@ -1,0 +1,18 @@
+<mujoco model="openarm_ucg_left_jaw">
+  <compiler meshdir="." angle="degree"/>
+  <visual><headlight ambient="0.45 0.45 0.45" diffuse="0.6 0.6 0.6"/><global offwidth="1280" offheight="720"/><quality shadowsize="2048"/></visual>
+  <asset>
+    <mesh name="jaw_hard" file="OpenArm_UCG_left_hard.stl"/>
+    <mesh name="jaw_soft" file="OpenArm_UCG_left_soft.stl"/>
+    <material name="hard" rgba="0.55 0.6 0.68 1"/>
+    <material name="soft" rgba="0.93 0.53 0.17 1"/>
+  </asset>
+  <worldbody>
+    <light pos="0.1 -0.2 0.4" dir="0 0.3 -1" diffuse="0.5 0.5 0.5" castshadow="false"/>
+    <geom type="plane" pos="0 0 0.02" size="0.5 0.5 0.01" rgba="0.93 0.94 0.96 1"/>
+    <body name="left_jaw" pos="0 0 0.08">
+      <geom name="hard" type="mesh" mesh="jaw_hard" material="hard"/>
+      <geom name="soft" type="mesh" mesh="jaw_soft" material="soft"/>
+    </body>
+  </worldbody>
+</mujoco>
